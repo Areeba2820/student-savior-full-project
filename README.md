@@ -31,13 +31,12 @@ A complete **Full Stack Web Application** designed to support students dealing w
 ## 🛠️ Technologies Used
 
 ### Frontend
-- React.js
 - HTML5
 - CSS3
 - JavaScript
 
 ### Backend
-- Python (Flask)
+- Python 
 
 ### Database
 - SQL

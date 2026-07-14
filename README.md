@@ -8,6 +8,9 @@ A complete **Full Stack Web Application** designed to support students dealing w
 
 - 🏠 Home
 - 🤖 AI Chat Assistant (Hologram)
+- 🌐 Dual Language Support
+  - **Complete Version:** AI Assistant communicates in **English**.
+  - **01 Version:** AI Assistant communicates in **Urdu**.
 - 🎨 Modern & Attractive Color Scheme
 
 ### 🧠 Mind Heaven
@@ -28,6 +31,7 @@ A complete **Full Stack Web Application** designed to support students dealing w
 ## 🛠️ Technologies Used
 
 ### Frontend
+- React.js
 - HTML5
 - CSS3
 - JavaScript
@@ -51,71 +55,16 @@ A complete **Full Stack Web Application** designed to support students dealing w
 ```text
 Student-Savior/
 │
-├── Frontend/
-│   ├── src/
-│   ├── public/
-│   ├── package.json
-│   └── ...
+├── 01/
+│   ├── Frontend/
+│   └── Backend/
 │
-├── Backend/
-│   ├── app.py
-│   ├── requirements.txt
-│   ├── routes/
-│   └── database/
+├── Complete/
+│   ├── Frontend/
+│   └── Backend/
 │
 └── README.md
 ```
-
----
-
-## ⚙️ Installation
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/your-username/student-savior.git
-```
-
-### 2. Open the Project Folder
-
-```bash
-cd student-savior
-```
-
-### 3. Install Backend Dependencies
-
-```bash
-pip install -r Backend/requirements.txt
-```
-
-### 4. Start the Backend Server
-
-```bash
-cd Backend
-python app.py
-```
-
-### 5. Start Ollama
-
-Make sure **Ollama** is installed and running before using the AI Chat Assistant.
-
-Example:
-
-```bash
-ollama serve
-```
-
-### 6. Run the Frontend
-
-If the frontend is built with React:
-
-```bash
-cd Frontend
-npm install
-npm start
-```
-
-If you are using a simple HTML frontend, simply open **index.html** using VS Code Live Server.
 
 ---
 
@@ -126,6 +75,7 @@ If you are using a simple HTML frontend, simply open **index.html** using VS Cod
 - Promote positive mental health awareness.
 - Inspire students through Islamic teachings (Quran & Hadith).
 - Build a supportive and interactive student community.
+- Support students through AI assistance in both **English** and **Urdu**.
 
 ---
 
